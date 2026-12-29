@@ -55,7 +55,7 @@ torch-scatter @ https://data.pyg.org/whl/torch-2.4.0%2Bcu124/torch_scatter-2.1.2
 # Windows 下使用 cu124 的 Torch 包
 torch==2.4.1+cu124
 torchvision==0.19.1+cu124
-torchaudio==2.4.1+cu124
+torchaudio==2.11.1
 xformers==0.0.28.post1
 
 # diffsynth
