@@ -1,5 +1,5 @@
 einops>=0.8.0
-transformers==4.49.0
+transformers==5.27.1
 tokenizers==0.21.1
 safetensors==0.5.3
 aiohttp>=3.11.11
