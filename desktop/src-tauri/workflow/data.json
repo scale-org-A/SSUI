@@ -1,0 +1,48 @@
+{
+  "officialWorkflows": [
+    {
+      "id": "image-generation",
+      "title": "图像生成工作流",
+      "description": "基于 Stable Diffusion、SDXL、Flux 等模型的文本生成图像工作流",
+      "icon": "media",
+      "fileList": [
+        "ssproject.yaml",
+        "workflow-sd1.py",
+        "workflow-sdxl.py",
+        "workflow-flux.py"
+      ]
+    },
+    {
+      "id": "canvas-drawing",
+      "title": "画布绘图工作流",
+      "description": "在画布上进行绘图创作与图像编辑的工作流",
+      "icon": "draw",
+      "fileList": [
+        "ssproject.yaml",
+        "workflow-canvas.py",
+        "workflow-sd1.py",
+        "workflow-sdxl.py",
+        "workflow-flux.py"
+      ]
+    },
+    {
+      "id": "video-generation",
+      "title": "视频生成工作流",
+      "description": "基于 AI 模型生成与编辑视频的工作流",
+      "icon": "video",
+      "fileList": [
+        "ssproject.yaml"
+      ]
+    },
+    {
+      "id": "speech-synthesis",
+      "title": "语音合成工作流",
+      "description": "文本转语音与语音合成的工作流",
+      "icon": "volume-up",
+      "fileList": [
+        "ssproject.yaml"
+      ]
+    }
+  ],
+  "communityWorkflows": []
+}

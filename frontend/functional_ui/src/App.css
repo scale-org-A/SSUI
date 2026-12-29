@@ -1,0 +1,111 @@
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+
+  /* 浅色主题色板 */
+  --ssui-bg: #f6f6f6;
+  --ssui-fg: #0f0f0f;
+  --ssui-fg-muted: #666666;
+  --ssui-card-bg: #ffffff;
+  --ssui-card-border: #e8e8e8;
+  --ssui-border: #dddddd;
+  --ssui-input-bg: #ffffff;
+  --ssui-item-bg: #f9f9f9;
+  --ssui-hover-bg: #f0f0f0;
+  --ssui-table-header-bg: #f5f5f5;
+  --ssui-primary: #396cd8;
+  --ssui-danger: #ff4d4f;
+  --ssui-scrollbar-track: rgba(234, 234, 234, 0.5);
+  --ssui-scrollbar-thumb: rgb(203, 203, 203);
+  --ssui-scrollbar-corner: rgba(239, 239, 239, 0.5);
+}
+
+/* JS 尚未设置 data-theme 时，跟随系统偏好 */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --ssui-bg: #2f2f2f;
+    --ssui-fg: #f6f6f6;
+    --ssui-fg-muted: #a6a6a6;
+    --ssui-card-bg: #3a3a3a;
+    --ssui-card-border: #4a4a4a;
+    --ssui-border: #555555;
+    --ssui-input-bg: #0f0f0f;
+    --ssui-item-bg: #3a3a3a;
+    --ssui-hover-bg: #444444;
+    --ssui-table-header-bg: #3a3a3a;
+    --ssui-primary: #24c8db;
+    --ssui-danger: #ff7a7a;
+    --ssui-scrollbar-track: rgba(60, 60, 60, 0.5);
+    --ssui-scrollbar-thumb: rgb(120, 120, 120);
+    --ssui-scrollbar-corner: rgba(60, 60, 60, 0.5);
+  }
+}
+
+/* 显式深色主题 */
+:root[data-theme='dark'] {
+  --ssui-bg: #2f2f2f;
+  --ssui-fg: #f6f6f6;
+  --ssui-fg-muted: #a6a6a6;
+  --ssui-card-bg: #3a3a3a;
+  --ssui-card-border: #4a4a4a;
+  --ssui-border: #555555;
+  --ssui-input-bg: #0f0f0f;
+  --ssui-item-bg: #3a3a3a;
+  --ssui-hover-bg: #444444;
+  --ssui-table-header-bg: #3a3a3a;
+  --ssui-primary: #24c8db;
+  --ssui-danger: #ff7a7a;
+  --ssui-scrollbar-track: rgba(60, 60, 60, 0.5);
+  --ssui-scrollbar-thumb: rgb(120, 120, 120);
+  --ssui-scrollbar-corner: rgba(60, 60, 60, 0.5);
+}
+
+html,
+body {
+  color: var(--ssui-fg);
+  background-color: var(--ssui-bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+input,
+button {
+  outline: none;
+}
+
+:focus {
+  outline: none !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--ssui-scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--ssui-scrollbar-thumb);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-corner {
+  background-color: var(--ssui-scrollbar-corner);
+}

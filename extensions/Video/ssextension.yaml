@@ -1,0 +1,16 @@
+name: Video
+version: 0.1.0
+server:
+  venv: shared
+  extension_dependencies:
+    - Image
+  dependencies:
+    - diffsynth>=1.1.9
+    - modelscope==1.26.0
+
+  main: extension.py
+
+web_ui:
+  dist: dist/
+  main: main.js
+  

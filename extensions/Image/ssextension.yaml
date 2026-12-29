@@ -1,0 +1,16 @@
+name: ImageExtension
+version: 0.1.0
+server:
+  venv: shared
+  dependencies:
+    - numpy>=1.21.2
+  packages:
+    - ssui_image
+  main: extension.py
+
+web_ui:
+  dist: dist/
+  mount: canvas/
+  file_opener:
+    - Canvas: /canvas/?path=(*.canvas)
+  
