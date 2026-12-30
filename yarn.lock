@@ -356,14 +356,7 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.25.9"
 
-"@babel/runtime@^7.1.2", "@babel/runtime@^7.5.5", "@babel/runtime@^7.8.7":
-  version "7.27.0"
-  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.27.0.tgz#fbee7cf97c709518ecc1f590984481d5460d4762"
-  integrity sha512-VtPOkrdPHZsKc/clNqyi9WUA8TINkZ4cGk63UUE3u4pmB2k+ZMQRDuIOagv8UVd6j7k0T3+RRIb7beKTebNbcw==
-  dependencies:
-    regenerator-runtime "^0.14.0"
-
-"@babel/runtime@^7.17.8", "@babel/runtime@^7.21.0", "@babel/runtime@^7.25.0", "@babel/runtime@^7.26.10":
+"@babel/runtime@^7.1.2", "@babel/runtime@^7.17.8", "@babel/runtime@^7.21.0", "@babel/runtime@^7.25.0", "@babel/runtime@^7.26.10", "@babel/runtime@^7.5.5", "@babel/runtime@^7.8.7":
   version "7.27.1"
   resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.27.1.tgz#9fce313d12c9a77507f264de74626e87fd0dc541"
   integrity sha512-1x3D2xEk2fRo3PAhwQwu5UubzgiVWSXTBfWpVd2Mx2AzRqJuDJCsgaDVZ7HB5iGzDW1Hl1sWN2mFyKjmR9uAog==
@@ -5465,11 +5458,6 @@ rechoir@^0.8.0:
   dependencies:
     resolve "^1.20.0"
 
-regenerator-runtime@^0.14.0:
-  version "0.14.1"
-  resolved "https://registry.yarnpkg.com/regenerator-runtime/-/regenerator-runtime-0.14.1.tgz#356ade10263f685dda125100cd862c1db895327f"
-  integrity sha512-dYnhHh0nJoMfnkZs6GmmhFknAGRrLznOu5nc9ML+EJxGvrx6H7teuevqVqCuPcPK//3eDrrjQhehXVx9cnkGdw==
-
 require-directory@^2.1.1:
   version "2.1.1"
   resolved "https://registry.yarnpkg.com/require-directory/-/require-directory-2.1.1.tgz#8c64ad5fd30dab1c976e2344ffe7f792a6a6df42"
@@ -5560,10 +5548,10 @@ rete-context-menu-plugin@^2.0.6:
   dependencies:
     "@babel/runtime" "^7.21.0"
 
-rete-react-plugin@^2.0.7:
-  version "2.0.7"
-  resolved "https://registry.yarnpkg.com/rete-react-plugin/-/rete-react-plugin-2.0.7.tgz#cb6ba6d82f36d7d1bc1a69bd6cd1ed23a620d345"
-  integrity sha512-LlTGtn2BIiuo51ni3vdNIp0ABjw4+ubi1PSI3qE3AGYTt+o3OOmeBEtyledM8nQjKe/kwRUF98o84lRx7TnPOg==
+rete-react-plugin@^2.1.2:
+  version "2.1.2"
+  resolved "https://registry.yarnpkg.com/rete-react-plugin/-/rete-react-plugin-2.1.2.tgz#d5571a3b3d128095d914e900c35c025b696a4bfa"
+  integrity sha512-1vXZTmmTDq+YxlN+y2OwYAFj1Ip0JARTYNLtH1QU/l4UOhJP/wETkf7Wu8tIl85fyp23/4UE88bSJJEqXYH2Bg==
   dependencies:
     "@babel/runtime" "^7.21.0"
     usehooks-ts "^3.1.0"
