@@ -1399,7 +1399,7 @@
     "@storybook/icons" "^1.2.12"
     ts-dedent "^2.0.0"
 
-"@storybook/builder-vite@8.6.12", "@storybook/builder-vite@^8.6.10":
+"@storybook/builder-vite@8.6.12":
   version "8.6.12"
   resolved "https://registry.yarnpkg.com/@storybook/builder-vite/-/builder-vite-8.6.12.tgz#33e5f795d1531bfcaa8f697f81a1baff2f1deedd"
   integrity sha512-Gju21ud/3Qw4v2vLNaa5SuJECsI9ICNRr2G0UyCCzRvCHg8jpA9lDReu2NqhLDyFIuDG+ZYT38gcaHEUoNQ8KQ==
@@ -1407,6 +1407,11 @@
     "@storybook/csf-plugin" "8.6.12"
     browser-assert "^1.2.1"
     ts-dedent "^2.0.0"
+
+"@storybook/builder-vite@^11.1.0":
+  version "11.1.0"
+  resolved "https://registry.yarnpkg.com/@storybook/builder-vite/-/builder-vite-11.1.0.tgz#b6caf8831b011d373aca832a983a0f06c0ad3680"
+  integrity sha512-uOc9uAMGIs6B6l5Lq9EKE5VaLHIG5hqoTXthwhChS3u/xqvNKBgNm1Vl+tJh5azPEGKYfHPJ9mBOElHY6WIgGw==
 
 "@storybook/components@8.6.12":
   version "8.6.12"

@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@storybook/addon-essentials": "^8.6.10",
-    "@storybook/builder-vite": "^8.6.10",
+    "@storybook/builder-vite": "^11.1.0",
     "@storybook/react-vite": "^8.6.10",
     "@tauri-apps/cli": "^2",
     "@types/react": "^18.3.1",
